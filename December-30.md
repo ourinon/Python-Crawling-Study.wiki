@@ -2,7 +2,7 @@
 
 python
 
-"""
+"""python
 
     if __name__=='main'
          코드
